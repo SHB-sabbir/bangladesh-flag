@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: white;
+}
+
+.flag {
+    width: 600px;
+    height: 400px;
+    background-color: #006745; 
+    position: relative;
+    border: 2px solid #000;
+}
+
+.circle {
+    width: 265px;
+    height:265px;
+    background-color: #f42a41; 
+    border-radius: 50%;
+    position: absolute;
+
+    top: 50%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+}
